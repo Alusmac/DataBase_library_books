@@ -135,7 +135,7 @@ Installation
 
 Clone the repository:
 
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Alusmac/DataBase_library_books
 
 Open the project in your SQL editor.
 
